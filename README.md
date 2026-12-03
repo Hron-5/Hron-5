@@ -16,6 +16,14 @@
 It reads Prisma migrations, compares them to the base schema, and labels each change **SAFE**, **RISKY** or **UNSAFE** with the reason and a suggested fix, posted as a PR comment. Reports can be signed with cosign.
 → See it in action in **[rollback-gate-demo](https://github.com/Hron-5/rollback-gate-demo)**: PR #1 breaks rollback to v1, PR #2 shows the safe way to make the same change.
 
+### 🌍 Open source contributions
+
+| Project | Contribution | Status |
+|---|---|---|
+| [**k8up-io/k8up**](https://github.com/k8up-io/k8up) | [Publish the Helm chart to an OCI registry (ghcr.io) and sign it with Cosign](https://github.com/k8up-io/k8up/pull/1308): keyless signing by digest, verification in the same release job, and docs for installing and verifying | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat&logo=githubactions&logoColor=white) |
+| [**kubermatic/kubeone**](https://github.com/kubermatic/kubeone) | [Fix permissions of hidden files in `/etc/cni/net.d`](https://github.com/kubermatic/kubeone/pull/4350): the permission fixer skipped dotfiles, which made CIS control 1.1.9 fail on control-plane nodes | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat&logo=kubernetes&logoColor=white) |
+| [**kubermatic/docs**](https://github.com/kubermatic/docs) | [CIS benchmark results for KubeOne 1.15 with Kubernetes 1.37](https://github.com/kubermatic/docs/pull/2378): ran the Trivy CIS scan on AWS and documented every control's result | ![Open](https://img.shields.io/badge/in_review-238636?style=flat&logo=github&logoColor=white) |
+
 ### 🛠️ Featured projects
 
 | Project | What it is | Stack |
